@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>قلمك AI — مولّد المحتوى العربي</title>
+  <meta name="description" content="مولّد محتوى تسويقي عربي للمسوّقين والمتاجر وصناع المحتوى." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand"><span class="logo">✦</span> قلمك AI</div>
+    <nav>
+      <a href="#generator">جرّب</a>
+      <a href="#features">المميزات</a>
+      <a href="#pricing">الأسعار</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="pill">⚡ SaaS عربي جاهز على Vercel بدون build مشاكل</span>
+        <h1>محتوى تسويقي عربي <span>يبيع</span> في ثواني</h1>
+        <p>اكتب عن منتجك مرة واحدة واحصل على كابشن، إعلان، إيميل، أو وصف منتج باللهجة المناسبة لجمهورك.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#generator">ابدأ التجربة</a>
+          <a class="btn ghost" href="#pricing">شاهد الأسعار</a>
+        </div>
+        <div class="stats">
+          <div><strong>بدون</strong><small>npm install</small></div>
+          <div><strong>Demo</strong><small>يعمل فورًا</small></div>
+          <div><strong>API</strong><small>Gemini جاهز</small></div>
+        </div>
+      </div>
+
+      <section id="generator" class="generator-card">
+        <div class="card-head">
+          <div>
+            <h2>مولّد المحتوى</h2>
+            <p>اضبط التفاصيل ثم ولّد نسخة جاهزة للنشر.</p>
+          </div>
+          <span class="badge" id="modeBadge">Demo</span>
+        </div>
+
+        <label>نوع المحتوى</label>
+        <div class="grid-options" id="types">
+          <button class="option active" data-type="كابشن سوشيال ميديا">📱<b>كابشن</b><small>إنستجرام · فيسبوك</small></button>
+          <button class="option" data-type="إعلان مدفوع">📣<b>إعلان</b><small>Meta · Google</small></button>
+          <button class="option" data-type="إيميل تسويقي">✉️<b>إيميل</b><small>Newsletter</small></button>
+          <button class="option" data-type="وصف منتج">🛍️<b>وصف منتج</b><small>Shopify · Store</small></button>
+        </div>
+
+        <div class="form-grid">
+          <div><label>النبرة</label><select id="tone"><option>محترف</option><option>ودود</option><option>مثير</option><option>فكاهي</option><option>عاطفي</option></select></div>
+          <div><label>اللهجة</label><select id="dialect"><option>مصري</option><option>خليجي</option><option>سعودي</option><option>إماراتي</option><option>عربي فصيح</option></select></div>
+          <div><label>الطول</label><select id="length"><option>متوسط</option><option>قصير</option><option>طويل</option></select></div>
+        </div>
+
+        <label>المنتج أو الخدمة</label>
+        <textarea id="product" placeholder="مثال: كريم مرطب للوجه بمكونات طبيعية مصرية">كريم مرطب للوجه بمكونات طبيعية مصرية</textarea>
+
+        <div class="form-grid two">
+          <div><label>الجمهور المستهدف</label><input id="audience" value="نساء من 20 إلى 35 سنة يهتمون بالعناية بالبشرة" /></div>
+          <div><label>العرض أو الميزة</label><input id="offer" value="خصم 20% لأول طلب" /></div>
+        </div>
+
+        <button class="btn primary full" id="generateBtn">✨ ولّد المحتوى</button>
+
+        <section class="result-box">
+          <div class="result-actions"><b>النتيجة</b><span><button id="copyBtn">نسخ</button><button id="downloadBtn">تحميل</button></span></div>
+          <pre id="result">اضغط “ولّد المحتوى” لرؤية النتيجة هنا.</pre>
+        </section>
+      </section>
+    </section>
+
+    <section id="features" class="features">
+      <h2>كل اللي يحتاجه المسوّق العربي</h2>
+      <p>واجهة بسيطة، مخرجات عربية طبيعية، وتجربة مناسبة للموبايل.</p>
+      <div class="feature-grid">
+        <article>📱<h3>كابشنات جاهزة</h3><p>منشورات مناسبة لفيسبوك وإنستجرام وتيك توك.</p></article>
+        <article>📣<h3>إعلانات أقوى</h3><p>نسخ إعلانية مختصرة وموجهة للتحويل.</p></article>
+        <article>✉️<h3>إيميلات تسويقية</h3><p>رسائل افتتاحية وعروض جاهزة للإرسال.</p></article>
+        <article>🛍️<h3>أوصاف منتجات</h3><p>وصف واضح يبرز المزايا ويزيد الثقة.</p></article>
+        <article>🌍<h3>لهجات عربية</h3><p>مصري وخليجي وفصيح بدون ترجمة حرفية.</p></article>
+        <article>⚙️<h3>جاهز للتطوير</h3><p>API route جاهز لـ Gemini بدون مكتبات خارجية.</p></article>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <h2>أسعار بسيطة وواضحة</h2>
+      <div class="price-grid">
+        <article><h3>مجاني</h3><strong>$0</strong><p>10 توليدات للتجربة</p><button>ابدأ مجانًا</button></article>
+        <article class="featured"><span>الأكثر شعبية</span><h3>Pro</h3><strong>$9</strong><p>500 توليدة شهريًا</p><button>اشترك الآن</button></article>
+        <article><h3>Agency</h3><strong>$29</strong><p>فرق ومشاريع متعددة</p><button>ابدأ Agency</button></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 قلمك AI — مصنوع للسوق العربي</footer>
+  <script src="./app.js"></script>
+</body>
+</html>
